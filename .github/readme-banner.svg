@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="YASH DASHRATH banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111111"/>
+      <stop offset="1" stop-color="#3F1D16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#E5483A" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#E5483A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#F4EFE6" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#E5483A" opacity="0.12"/>
+  <rect x="820" y="70" width="62" height="62" rx="12" fill="#F4EFE6"/><rect x="900" y="70" width="62" height="62" rx="12" fill="#E5483A"/><rect x="860" y="130" width="62" height="62" rx="12" fill="#F4EFE6"/><rect x="900" y="190" width="62" height="62" rx="12" fill="#E5483A"/><rect x="900" y="260" width="62" height="62" rx="12" fill="#F4EFE6"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#E5483A">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-1" fill="#FFFFFF">YASH DASHRATH</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">Building apps, games and creative systems.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#F4EFE6">Code. Create. Ship.</text>
+  <rect x="64" y="282" width="151" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="139.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Developer</text><rect x="229" y="282" width="125" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="291.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Founder</text><rect x="368" y="282" width="125" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="430.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Creator</text>
+</svg>

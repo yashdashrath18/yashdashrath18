@@ -1,4 +1,6 @@
-# Hi, I'm Yash Dashrath
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Yash Dashrath banner" width="100%">
+</p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=yashdashrath18&color=0e75b6&style=flat)
 
