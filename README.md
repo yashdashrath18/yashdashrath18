@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/pixel-studio.svg" alt="Yash Dashrath's animated pixel studio" width="100%">
+  <img src=".github/pixel-studio-v2.svg" alt="Yash Dashrath's animated pixel studio" width="100%">
 </p>
 
 <p align="center">
