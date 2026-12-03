@@ -1,9 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/hero-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/hero-day.svg">
-    <img src=".github/one-take/hero-day.svg" alt="ONE TAKE viewfinder poster: Yash Dashrath builds offline-first apps and games. 18 builds. Founder of Yash MediaWorks, Pune." width="100%">
-  </picture>
+  <img src=".github/one-take/hero-day.svg#gh-light-mode-only" alt="ONE TAKE viewfinder poster: Yash Dashrath builds offline-first apps and games. 18 builds. Founder of Yash MediaWorks, Pune." width="100%">
+  <img src=".github/one-take/hero-night.svg#gh-dark-mode-only" alt="ONE TAKE viewfinder poster: Yash Dashrath builds offline-first apps and games. 18 builds. Founder of Yash MediaWorks, Pune." width="100%">
 </p>
 
 # Yash Dashrath
@@ -17,11 +14,8 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 ## Shot 01 · Call sheet
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/call-sheet-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/call-sheet-day.svg">
-    <img src=".github/one-take/call-sheet-day.svg" alt="Call sheet: 18 offline-first builds, Harvest Lane 3D in private development, Yash MediaWorks as camera B, open to internships and clients." width="100%">
-  </picture>
+  <img src=".github/one-take/call-sheet-day.svg#gh-light-mode-only" alt="Call sheet: 18 offline-first builds, Harvest Lane 3D in private development, Yash MediaWorks as camera B, open to internships and clients." width="100%">
+  <img src=".github/one-take/call-sheet-night.svg#gh-dark-mode-only" alt="Call sheet: 18 offline-first builds, Harvest Lane 3D in private development, Yash MediaWorks as camera B, open to internships and clients." width="100%">
 </p>
 
 - **Camera A, builder:** offline-first apps, games, C++, Python, JavaScript, TypeScript, React, Three.js, Arduino.
@@ -31,11 +25,8 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 ## Shot 02 · Contact sheet: 18 builds
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/contact-sheet-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/contact-sheet-day.svg">
-    <img src=".github/one-take/contact-sheet-day.svg" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
-  </picture>
+  <img src=".github/one-take/contact-sheet-day.svg#gh-light-mode-only" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
+  <img src=".github/one-take/contact-sheet-night.svg#gh-dark-mode-only" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
 </p>
 
 ### Featured frames
@@ -92,11 +83,8 @@ Founder of [Yash MediaWorks](https://www.linkedin.com/company/yashmediaworks/) s
 Creative proof lives at [@shotbyyassh](https://www.instagram.com/shotbyyassh/) for photography and cinematography. Developer builds live at [@madebyyassh](https://www.instagram.com/madebyyassh/).
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/slate-night.svg">
-    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/slate-day.svg">
-    <img src=".github/one-take/slate-day.svg" alt="ONE TAKE slate divider: keep rolling" width="100%">
-  </picture>
+  <img src=".github/one-take/slate-day.svg#gh-light-mode-only" alt="ONE TAKE slate divider: keep rolling" width="100%">
+  <img src=".github/one-take/slate-night.svg#gh-dark-mode-only" alt="ONE TAKE slate divider: keep rolling" width="100%">
 </p>
 
 ## Credits
