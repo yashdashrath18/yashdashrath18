@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+<title id="title">Gathri poster</title><desc id="desc">Gathri: Things cycle. People trade. Offline-first showcase.</desc>
+<rect width="600" height="420" fill="#123524"/><rect x="22" y="22" width="556" height="376" rx="24" fill="none" stroke="#F4EFE6" stroke-width="3"/>
+<circle cx="500" cy="96" r="48" fill="none" stroke="#F2B705" stroke-width="12"/><circle cx="500" cy="96" r="16" fill="#F2B705"/>
+<text x="52" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" letter-spacing="4" fill="#F2B705">CAMPUS MARKET</text>
+<text x="48" y="208" font-family="Inter, Arial, Helvetica, sans-serif" font-size="76" font-weight="900" fill="#F4EFE6">GATHRI</text>
+<text x="52" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="31" fill="#F4EFE6">Things cycle. People trade.</text>
+<text x="52" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" letter-spacing="3" fill="#F2B705">OFFLINE-FIRST · SHOWCASE</text></svg>

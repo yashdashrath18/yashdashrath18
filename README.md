@@ -1,83 +1,108 @@
 <p align="center">
-  <img src=".github/pixel-studio-v2.svg" alt="Yash Dashrath's animated pixel studio" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/hero-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/hero-day.svg">
+    <img src=".github/one-take/hero-day.svg" alt="ONE TAKE viewfinder poster: Yash Dashrath builds offline-first apps and games. 18 builds. Founder of Yash MediaWorks, Pune." width="100%">
+  </picture>
 </p>
+
+# Yash Dashrath
+
+**I build offline-first apps and games.** 18 builds shipped as working prototypes and showcases, now building a private 3D farming game toward store release. Founder, Yash MediaWorks. CSE student in Pune.
+
+[Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [Yash MediaWorks](https://www.linkedin.com/company/yashmediaworks/) · [@madebyyassh](https://www.instagram.com/madebyyassh/) · [@shotbyyassh](https://www.instagram.com/shotbyyassh/)
+
+Open to **tech internships**, product collaborations, and selected **Yash MediaWorks** projects.
+
+## Shot 01 · Call sheet
 
 <p align="center">
-  <strong>CS student in Pune. Founder of Yash MediaWorks.</strong><br>
-  I build apps, games, and media systems where software meets storytelling.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/call-sheet-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/call-sheet-day.svg">
+    <img src=".github/one-take/call-sheet-day.svg" alt="Call sheet: 18 offline-first builds, Harvest Lane 3D in private development, Yash MediaWorks as camera B, open to internships and clients." width="100%">
+  </picture>
 </p>
+
+- **Camera A, builder:** offline-first apps, games, C++, Python, JavaScript, TypeScript, React, Three.js, Arduino.
+- **Current frame:** Harvest Lane 3D, private while it moves toward store release.
+- **Camera B, founder:** Yash MediaWorks, profile and brand audits, positioning, content systems, performance marketing.
+
+## Shot 02 · Contact sheet: 18 builds
 
 <p align="center">
-  <a href="https://yashdashrath18.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/yash-dashrath"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.linkedin.com/company/yashmediaworks/"><img alt="Yash MediaWorks" src="https://img.shields.io/badge/Yash_MediaWorks-E5483A?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.instagram.com/shotbyyassh/"><img alt="Instagram" src="https://img.shields.io/badge/@shotbyyassh-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=yashdashrath18&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/contact-sheet-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/contact-sheet-day.svg">
+    <img src=".github/one-take/contact-sheet-day.svg" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
+  </picture>
 </p>
 
-## Inside the studio
-
-| Build | Create | Grow |
-|---|---|---|
-| 18 offline-first apps and games | Photography, cinematography, and video editing | Founder-led content and brand systems |
-| C++, Python, JavaScript, TypeScript, React | Premiere Pro, After Effects, DaVinci Resolve | Yash MediaWorks, founded Aug 2025 |
-| Arduino and practical electronics | Photoshop and Canva | Marketing Specialist, GDGoC NMIET |
-
-I am a BTech Computer Science student at NMIET, Pune, working at the intersection of computer science and creative media: software, AI tools and automation, video editing, cinematography, and design.
-
-## Featured builds
-
-| Project | What it is |
-|---|---|
-| **Harvest Lane 3D** | An original 3D farming and market tycoon built with Three.js and TypeScript. Currently private while it moves toward store release. |
-| [**Thick**](https://github.com/yashdashrath18/thick) | A satisfying ASMR calculator where every key press answers with sound and haptics. |
-| [**Blobbo**](https://github.com/yashdashrath18/blobbo) | A calm notes app with text, checklists, and sketch notes on dotted paper. |
-| [**AnonAdda**](https://github.com/yashdashrath18/anonadda) | A pseudonymous student community built around chosen handles, not real names. |
-| [**StudyLoot**](https://github.com/yashdashrath18/studyloot) | A study-resource exchange where sharing earns Aura Points. |
-| [**Gathri**](https://github.com/yashdashrath18/gathri) | A college marketplace for things campus life cycles through. |
-| [**Snake**](https://github.com/yashdashrath18/snake) | A phone-first Snake game with Classic, Wrap, Timed, and Zen modes. |
-| [**Minesweeper**](https://github.com/yashdashrath18/minesweeper) | The real rules done properly: safe first tap, flood reveal, chording, and flag mode. |
-| [**Student Management System**](https://github.com/yashdashrath18/Student-Management-System-) | A C++ console application using OOP, STL vectors, file persistence, CRUD, and CGPA validation. |
-
-More showcases: [Torch](https://github.com/yashdashrath18/torch) · [Alarm](https://github.com/yashdashrath18/alarm) · [Tic-Tac-Toe](https://github.com/yashdashrath18/tic-tac-toe) · [Expense Log](https://github.com/yashdashrath18/expense-log) · [Habit Tracker](https://github.com/yashdashrath18/habit-tracker) · [ASMR Farmer Simulator](https://github.com/yashdashrath18/asmr-farmer-simulator) · [Art and Design](https://github.com/yashdashrath18/art-and-design) · [Vublo](https://github.com/yashdashrath18/vublo) · [Aevlo](https://github.com/yashdashrath18/aevlo) · [Xevlo](https://github.com/yashdashrath18/xevlo) · [CPP-Programs](https://github.com/yashdashrath18/CPP-Programs)
-
-## Tech and tools
+### Featured frames
 
 <p align="center">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white">
-  <img alt="Premiere Pro" src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white">
-  <img alt="After Effects" src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white">
-  <img alt="DaVinci Resolve" src="https://img.shields.io/badge/DaVinci_Resolve-233AFF?style=for-the-badge&logo=davinciresolve&logoColor=white">
-  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white">
-  <img alt="Canva" src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white">
+  <a href="https://github.com/yashdashrath18/thick"><img src=".github/one-take/poster-thick.svg" alt="Thick poster: ASMR calculator, every key answers" width="49%"></a>
+  <a href="https://github.com/yashdashrath18/xevlo"><img src=".github/one-take/poster-xevlo.svg" alt="Xevlo poster: focus timer, 25:00 start" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/yashdashrath18/blobbo"><img src=".github/one-take/poster-blobbo.svg" alt="Blobbo poster: calm notes with text, checklists, and sketches" width="49%"></a>
+  <a href="https://github.com/yashdashrath18/gathri"><img src=".github/one-take/poster-gathri.svg" alt="Gathri poster: campus marketplace" width="49%"></a>
 </p>
 
-## GitHub activity
+- [**Thick**](https://github.com/yashdashrath18/thick): satisfying ASMR calculator where every key press answers with sound and haptics.
+- [**Xevlo**](https://github.com/yashdashrath18/xevlo): offline Pomodoro focus timer with presets, ambient sound mixing, tasks, and stats.
+- [**Blobbo**](https://github.com/yashdashrath18/blobbo): calm notes with text, checklists, and sketch notes on dotted paper.
+- [**Gathri**](https://github.com/yashdashrath18/gathri): campus marketplace for things student life cycles through.
+
+<details>
+<summary><strong>Open the remaining 14 frames</strong></summary>
+
+### Apps and tools
+
+- [**AnonAdda**](https://github.com/yashdashrath18/anonadda): pseudonymous student community built around chosen handles.
+- [**StudyLoot**](https://github.com/yashdashrath18/studyloot): study-resource exchange where sharing earns Aura Points.
+- [**Vublo**](https://github.com/yashdashrath18/vublo): local-first media player.
+- [**Aevlo**](https://github.com/yashdashrath18/aevlo): breathing trainer.
+- **Ploblo**: voice translation app, private showcase for now.
+- [**Torch**](https://github.com/yashdashrath18/torch): offline torch utility.
+- [**Alarm**](https://github.com/yashdashrath18/alarm): offline alarm utility.
+- [**Expense Log**](https://github.com/yashdashrath18/expense-log): personal expense tracking.
+- [**Habit Tracker**](https://github.com/yashdashrath18/habit-tracker): daily habit tracking.
+- [**Art and Design**](https://github.com/yashdashrath18/art-and-design): creative design playground.
+
+### Games
+
+- [**Snake**](https://github.com/yashdashrath18/snake): phone-first Snake with Classic, Wrap, Timed, and Zen modes.
+- [**Minesweeper**](https://github.com/yashdashrath18/minesweeper): safe first tap, flood reveal, chording, and flag mode.
+- [**Tic-Tac-Toe**](https://github.com/yashdashrath18/tic-tac-toe): offline Tic-Tac-Toe.
+- [**ASMR Farmer Simulator**](https://github.com/yashdashrath18/asmr-farmer-simulator): calm farming simulator.
+
+Also on GitHub: [Student Management System](https://github.com/yashdashrath18/Student-Management-System-), a C++ OOP console application with STL vectors, file persistence, CRUD, and CGPA validation; and [CPP-Programs](https://github.com/yashdashrath18/CPP-Programs).
+
+</details>
+
+## Frame still exposing · Harvest Lane 3D
+
+An original 3D farming and market tycoon built with Three.js and TypeScript. It is **private by design** while it moves toward store release, so there is no public play link and no public source. The frame is still exposing.
+
+## B-camera · Yash MediaWorks
+
+Founder of [Yash MediaWorks](https://www.linkedin.com/company/yashmediaworks/) since Aug 2025. We do not chase views. We build growth: profile and brand audits, growth strategy and positioning, content systems that convert, and performance marketing.
+
+Creative proof lives at [@shotbyyassh](https://www.instagram.com/shotbyyassh/) for photography and cinematography. Developer builds live at [@madebyyassh](https://www.instagram.com/madebyyassh/).
 
 <p align="center">
-  <img alt="Yash Dashrath build log" src=".github/activity-card.svg" width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/one-take/slate-night.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/one-take/slate-day.svg">
+    <img src=".github/one-take/slate-day.svg" alt="ONE TAKE slate divider: keep rolling" width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=yashdashrath18&theme=tokyonight&hide_border=true">
-</p>
+## Credits
 
-## Open to
+**Stack:** C++ · Python · JavaScript · TypeScript · React · Three.js · Arduino · Premiere Pro · After Effects · DaVinci Resolve · Photoshop · Canva
 
-Learning, collaboration, internships, and opportunities that challenge me to grow. Based in Pune, Maharashtra, and open to remote work.
+**Contact:** [Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [X @YashDashrath](https://x.com/yashdashrath) · [Reddit u/ashnotyash](https://www.reddit.com/user/ashnotyash/) · yashdashrath18@gmail.com
 
-## Connect
-
-- Portfolio: https://yashdashrath18.github.io/portfolio/
-- LinkedIn: https://www.linkedin.com/in/yash-dashrath
-- Yash MediaWorks: https://www.linkedin.com/company/yashmediaworks/
-- Instagram: [@shotbyyassh](https://www.instagram.com/shotbyyassh/)
-- X: [@YashDashrath](https://x.com/yashdashrath)
-- Reddit: [u/ashnotyash](https://www.reddit.com/user/ashnotyash/)
-- Email: yashdashrath18@gmail.com
+<sub>How this profile works: repo-owned SVG, day shoot and night shoot variants, generated by <a href="scripts/generate_profile_assets.py">scripts/generate_profile_assets.py</a> from <a href="data/profile.json">data/profile.json</a>. No third-party widgets. No cuts.</sub>

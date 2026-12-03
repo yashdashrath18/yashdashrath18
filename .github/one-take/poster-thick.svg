@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+<title id="title">Thick poster</title><desc id="desc">Thick: Every key answers. Offline-first showcase.</desc>
+<rect width="600" height="420" fill="#111111"/><rect x="22" y="22" width="556" height="376" rx="24" fill="none" stroke="#F4EFE6" stroke-width="3"/>
+<circle cx="500" cy="96" r="48" fill="none" stroke="#FFD84D" stroke-width="12"/><circle cx="500" cy="96" r="16" fill="#FFD84D"/>
+<text x="52" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="23" letter-spacing="4" fill="#FFD84D">ASMR CALCULATOR</text>
+<text x="48" y="208" font-family="Inter, Arial, Helvetica, sans-serif" font-size="76" font-weight="900" fill="#F4EFE6">THICK</text>
+<text x="52" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="31" fill="#F4EFE6">Every key answers.</text>
+<text x="52" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" letter-spacing="3" fill="#FFD84D">OFFLINE-FIRST · SHOWCASE</text></svg>

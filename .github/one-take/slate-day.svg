@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+<title id="title">ONE TAKE slate divider</title><desc id="desc">Clapper slate divider reading One Take, keep rolling.</desc>
+<rect width="1200" height="150" fill="#F4EFE6"/><g><rect x="24" y="34" width="1152" height="82" rx="18" fill="#FFFDF7" stroke="#111111" stroke-width="3"/>
+<path d="M24 52 L140 34 L210 116 L94 116 Z M250 34 L360 34 L430 116 L320 116 Z M470 34 L580 34 L650 116 L540 116 Z M690 34 L800 34 L870 116 L760 116 Z M910 34 L1020 34 L1090 116 L980 116 Z" fill="#111111" opacity=".12"/>
+<text x="600" y="88" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="27" letter-spacing="6" fill="#111111">ONE TAKE · KEEP ROLLING</text>
+<animateTransform attributeName="transform" type="rotate" values="-0.4 600 75;0 600 75" dur="0.7s" fill="freeze"/></g></svg>
