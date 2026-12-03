@@ -61,8 +61,7 @@ More showcases: [Torch](https://github.com/yashdashrath18/torch) · [Alarm](http
 ## GitHub activity
 
 <p align="center">
-  <img height="170" alt="Yash's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yashdashrath18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true">
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashdashrath18&layout=compact&theme=tokyonight&hide_border=true">
+  <img alt="Yash Dashrath build log" src=".github/activity-card.svg" width="760">
 </p>
 
 <p align="center">
