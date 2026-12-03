@@ -16,7 +16,7 @@
       .cloud{animation:drift 9s ease-in-out infinite alternate}.cloud2{animation:drift 12s ease-in-out infinite alternate-reverse}
       @keyframes drift{from{transform:translateX(-12px)}to{transform:translateX(22px)}}
       .blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-      .code{animation:scroll 7s linear infinite}@keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-54px)}}
+      .code{animation:scroll 7s linear infinite}@keyframes scroll{from{transform:translateY(8px)}to{transform:translateY(-38px)}}
       .lamp{animation:flicker 4s ease-in-out infinite}@keyframes flicker{0%,100%{opacity:.72}48%{opacity:.95}52%{opacity:.62}56%{opacity:.9}}
       .plant{transform-origin:1038px 392px;animation:sway 4.5s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
       .float{animation:float 3.6s ease-in-out infinite alternate}@keyframes float{from{transform:translateY(0)}to{transform:translateY(-8px)}}
@@ -44,7 +44,7 @@
   <g class="float">
     <rect x="386" y="58" width="132" height="150" rx="18" fill="#111827" stroke="#475569" stroke-width="3"/>
     <g><rect x="407" y="84" width="28" height="28" rx="5" fill="#f4efe6"/><rect x="465" y="84" width="28" height="28" rx="5" fill="#e5483a"/><rect x="436" y="113" width="28" height="28" rx="5" fill="#f4efe6"/><rect x="452" y="142" width="28" height="28" rx="5" fill="#e5483a"/><rect x="452" y="171" width="28" height="28" rx="5" fill="#f4efe6"/></g>
-    <text x="452" y="232" text-anchor="middle" class="mono" font-size="13" fill="#e2e8f0">YASH MEDIAWORKS</text>
+    <text x="452" y="203" text-anchor="middle" class="mono" font-size="11" fill="#e2e8f0">YASH MEDIAWORKS</text>
   </g>
 
   <!-- shelf -->
