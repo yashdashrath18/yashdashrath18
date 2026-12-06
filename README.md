@@ -18,7 +18,7 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
   <img src=".github/one-take/call-sheet-night.svg#gh-dark-mode-only" alt="Call sheet: 18 offline-first builds, Harvest Lane 3D in private development, Yash MediaWorks as camera B, open to internships and clients." width="100%">
 </p>
 
-- **Camera A, builder:** offline-first apps, games, C++, Python, JavaScript, TypeScript, React, Three.js, Arduino.
+- **Camera A, builder:** 18 offline-first apps rebuilt native in TypeScript with React Native (Expo), games, C++, Python, JavaScript, TypeScript, React, React Native, Expo, Three.js, Arduino.
 - **Current frame:** Harvest Lane 3D, private while it moves toward store release.
 - **Camera B, founder:** Yash MediaWorks, profile and brand audits, positioning, content systems, performance marketing.
 
@@ -89,7 +89,7 @@ Creative proof lives at [@shotbyyassh](https://www.instagram.com/shotbyyassh/) f
 
 ## Credits
 
-**Stack:** C++ · Python · JavaScript · TypeScript · React · Three.js · Arduino · Premiere Pro · After Effects · DaVinci Resolve · Photoshop · Canva
+**Stack:** C++ · Python · JavaScript · TypeScript · React · React Native · Expo · Three.js · Arduino · Premiere Pro · After Effects · DaVinci Resolve · Photoshop · Canva
 
 **Contact:** [Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [X @YashDashrath](https://x.com/yashdashrath) · [Reddit u/ashnotyash](https://www.reddit.com/user/ashnotyash/) · yashdashrath18@gmail.com
 
