@@ -5,7 +5,7 @@
 
 # Yash Dashrath
 
-**I build offline-first apps and games.** 18 builds shipped as working prototypes and showcases, now building a private 3D farming game toward store release. Founder, Yash MediaWorks. CSE student in Pune.
+**I build offline-first apps and games.** 18 offline-first builds rebuilt native in TypeScript with React Native (Expo), plus open-source tools and private games in development. Founder, Yash MediaWorks. CSE student in Pune.
 
 [Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [Yash MediaWorks](https://www.linkedin.com/company/yashmediaworks/) · [@madebyyassh](https://www.instagram.com/madebyyassh/) · [@shotbyyassh](https://www.instagram.com/shotbyyassh/)
 
@@ -22,14 +22,9 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 - **Current frame:** Harvest Lane 3D, private while it moves toward store release.
 - **Camera B, founder:** Yash MediaWorks, profile and brand audits, positioning, content systems, performance marketing.
 
-## Shot 02 · Contact sheet: 18 builds
+## Shot 02 · All projects
 
-<p align="center">
-  <img src=".github/one-take/contact-sheet-day.svg#gh-light-mode-only" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
-  <img src=".github/one-take/contact-sheet-night.svg#gh-dark-mode-only" alt="Contact sheet naming all 18 builds: Thick, Xevlo, Blobbo, Gathri, AnonAdda, StudyLoot, Vublo, Aevlo, Ploblo, Snake, Minesweeper, Tic-Tac-Toe, Torch, Alarm, Expense Log, Habit Tracker, ASMR Farmer Simulator, and Art and Design." width="100%">
-</p>
-
-### Featured frames
+### Featured
 
 <p align="center">
   <a href="https://github.com/yashdashrath18/thick"><img src=".github/one-take/poster-thick.svg" alt="Thick poster: ASMR calculator, every key answers" width="49%"></a>
@@ -44,33 +39,48 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 - [**Xevlo**](https://github.com/yashdashrath18/xevlo): offline Pomodoro focus timer with presets, ambient sound mixing, tasks, and stats.
 - [**Blobbo**](https://github.com/yashdashrath18/blobbo): calm notes with text, checklists, and sketch notes on dotted paper.
 - [**Gathri**](https://github.com/yashdashrath18/gathri): campus marketplace for things student life cycles through.
+- **Arxlo**: native research reader for arXiv papers, public-domain books, and RSS articles, with highlights, notes, collections, and offline saving. Built and locally verified; device testing pending.
+- **Ruvlo**: 32 offline tools in one native app. Built locally; device testing pending.
 
-<details>
-<summary><strong>Open the remaining 14 frames</strong></summary>
-
-### Apps and tools
+### Apps
 
 - [**AnonAdda**](https://github.com/yashdashrath18/anonadda): pseudonymous student community built around chosen handles.
 - [**StudyLoot**](https://github.com/yashdashrath18/studyloot): study-resource exchange where sharing earns Aura Points.
-- [**Vublo**](https://github.com/yashdashrath18/vublo): local-first media player.
-- [**Aevlo**](https://github.com/yashdashrath18/aevlo): breathing trainer.
-- **Ploblo**: voice translation app, private showcase for now.
+- [**Vublo**](https://github.com/yashdashrath18/vublo): local-first media player for downloaded video and audio.
+- [**Aevlo**](https://github.com/yashdashrath18/aevlo): breathing trainer with guided exercises.
 - [**Torch**](https://github.com/yashdashrath18/torch): offline torch utility.
 - [**Alarm**](https://github.com/yashdashrath18/alarm): offline alarm utility.
-- [**Expense Log**](https://github.com/yashdashrath18/expense-log): personal expense tracking.
-- [**Habit Tracker**](https://github.com/yashdashrath18/habit-tracker): daily habit tracking.
-- [**Art and Design**](https://github.com/yashdashrath18/art-and-design): creative design playground.
+- [**Expense Log**](https://github.com/yashdashrath18/expense-log): personal expense tracking built for India.
+- [**Habit Tracker**](https://github.com/yashdashrath18/habit-tracker): daily habit tracking with honest streaks.
+- [**Art and Design**](https://github.com/yashdashrath18/art-and-design): creative drawing canvas and design playground.
 
 ### Games
 
+- **Bitevlo**: manual clutch driving game built around the bite point. Built locally; phone playtest pending.
 - [**Snake**](https://github.com/yashdashrath18/snake): phone-first Snake with Classic, Wrap, Timed, and Zen modes.
 - [**Minesweeper**](https://github.com/yashdashrath18/minesweeper): safe first tap, flood reveal, chording, and flag mode.
-- [**Tic-Tac-Toe**](https://github.com/yashdashrath18/tic-tac-toe): offline Tic-Tac-Toe.
-- [**ASMR Farmer Simulator**](https://github.com/yashdashrath18/asmr-farmer-simulator): calm farming simulator.
+- [**Tic-Tac-Toe**](https://github.com/yashdashrath18/tic-tac-toe): offline Tic-Tac-Toe, taken seriously.
+- [**ASMR Farmer Simulator**](https://github.com/yashdashrath18/asmr-farmer-simulator): calm farming simulator built for sound and touch.
 
-Also on GitHub: [Student Management System](https://github.com/yashdashrath18/Student-Management-System-), a C++ OOP console application with STL vectors, file persistence, CRUD, and CGPA validation; and [CPP-Programs](https://github.com/yashdashrath18/CPP-Programs).
+### Tools and open source
 
-</details>
+- **Sketlo**: open-source doodle-style new tab for Brave with modes, dock, widgets, notes, and local-first privacy. MIT licensed.
+- **approval-guard**: original agent skill that stops an AI agent publishing the wrong draft. MIT licensed.
+- [**Portfolio**](https://yashdashrath18.github.io/portfolio/): apps, games, media work, and experiments in one place.
+
+### Private builds
+
+- **Harvest Lane 3D**: original 3D farming and market tycoon in private development toward store release.
+- **Ploblo**: voice translation app with native speech recognition and text-to-speech bridges. Phone testing pending.
+- **Jarvis on PC**: local-first Windows HUD companion with voice, screen-on-command, and permission tiers. Private development.
+- **Shared Living**: stopped household pilot for expense splits and task rotation. Private, not a live product.
+
+### Learning and code
+
+- [**CPP-Programs**](https://github.com/yashdashrath18/CPP-Programs): C++ practice programs and programming fundamentals.
+- **Student Management System**: C++ OOP console application with STL vectors, file persistence, CRUD, and CGPA validation.
+
+Showcase repositories contain no app source code. Open-source projects are marked MIT licensed above.
 
 ## Frame still exposing · Harvest Lane 3D
 
