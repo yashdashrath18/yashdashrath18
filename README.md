@@ -1,6 +1,5 @@
 <p align="center">
-  <img src=".github/tech/profile-banner-app-light.png#gh-light-mode-only" alt="Yash Dashrath, software developer. Offline-first apps, games and open-source tools, with 21 app logos." width="100%">
-  <img src=".github/tech/profile-banner-app-dark.png#gh-dark-mode-only" alt="Yash Dashrath, software developer. Offline-first apps, games and open-source tools, with 21 app logos." width="100%">
+  <img src=".github/tech/profile-banner-3d-ad.png" alt="Yash Dashrath, software developer. Offline-first apps, games and open-source tools, with 21 app logos as glossy 3D blocks." width="100%">
 </p>
 
 # Yash Dashrath
