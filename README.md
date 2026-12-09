@@ -39,8 +39,8 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 - [**Xevlo**](https://github.com/yashdashrath18/xevlo): offline Pomodoro focus timer with presets, ambient sound mixing, tasks, and stats.
 - [**Blobbo**](https://github.com/yashdashrath18/blobbo): calm notes with text, checklists, and sketch notes on dotted paper.
 - [**Gathri**](https://github.com/yashdashrath18/gathri): campus marketplace for things student life cycles through.
-- **Arxlo**: native research reader for arXiv papers, public-domain books, and RSS articles, with highlights, notes, collections, and offline saving. Built and locally verified; device testing pending.
-- **Ruvlo**: 32 offline tools in one native app. Built locally; device testing pending.
+- **[Arxlo](https://github.com/yashdashrath18/arxlo)**: native research reader for arXiv papers, public-domain books, and RSS articles, with highlights, notes, collections, and offline saving. Built and locally verified; device testing pending.
+- **[Ruvlo](https://github.com/yashdashrath18/ruvlo)**: 32 offline tools in one native app. Built locally; device testing pending.
 
 ### Apps
 
@@ -56,7 +56,7 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 
 ### Games
 
-- **Bitevlo**: manual clutch driving game built around the bite point. Built locally; phone playtest pending.
+- **[Bitevlo](https://github.com/yashdashrath18/bitevlo)**: manual clutch driving game built around the bite point. Built locally; phone playtest pending.
 - [**Snake**](https://github.com/yashdashrath18/snake): phone-first Snake with Classic, Wrap, Timed, and Zen modes.
 - [**Minesweeper**](https://github.com/yashdashrath18/minesweeper): safe first tap, flood reveal, chording, and flag mode.
 - [**Tic-Tac-Toe**](https://github.com/yashdashrath18/tic-tac-toe): offline Tic-Tac-Toe, taken seriously.
@@ -64,8 +64,8 @@ Open to **tech internships**, product collaborations, and selected **Yash MediaW
 
 ### Tools and open source
 
-- **Sketlo**: open-source doodle-style new tab for Brave with modes, dock, widgets, notes, and local-first privacy. MIT licensed.
-- **approval-guard**: original agent skill that stops an AI agent publishing the wrong draft. MIT licensed.
+- **[Sketlo](https://github.com/yashdashrath18/sketlo)**: open-source doodle-style new tab for Brave with modes, dock, widgets, notes, and local-first privacy. MIT licensed.
+- **[approval-guard](https://github.com/yashdashrath18/approval-guard)**: original agent skill that stops an AI agent publishing the wrong draft. MIT licensed.
 - [**Portfolio**](https://yashdashrath18.github.io/portfolio/): apps, games, media work, and experiments in one place.
 
 ### Private builds
