@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img">
+<defs><linearGradient id="gapprovalguard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset=".45" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="capprovalguard"><rect x="6" y="4" width="108" height="108" rx="26"/></clipPath></defs>
+<rect x="10" y="12" width="108" height="108" rx="26" fill="#3b2a6b" opacity=".28"/>
+<g clip-path="url(#capprovalguard)"><defs><linearGradient id="bapprovalguard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6C3CE9"/><stop offset="1" stop-color="#3b2a6b"/></linearGradient></defs><rect x="6" y="4" width="108" height="108" fill="url(#bapprovalguard)"/><path d="M60 22 L92 34 V60 C92 82 78 94 60 102 C42 94 28 82 28 60 V34 Z" fill="#fff" opacity=".95"/><path d="M45 60 L56 71 L77 47" fill="none" stroke="#6C3CE9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="4" width="108" height="108" rx="26" fill="url(#gapprovalguard)"/></g>
+<rect x="6" y="4" width="108" height="108" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2"/></svg>

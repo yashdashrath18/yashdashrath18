@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img">
+<defs><linearGradient id="gharvestlane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset=".45" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="charvestlane"><rect x="6" y="4" width="108" height="108" rx="26"/></clipPath></defs>
+<rect x="10" y="12" width="108" height="108" rx="26" fill="#3b2a6b" opacity=".28"/>
+<g clip-path="url(#charvestlane)"><defs><linearGradient id="bharvestlane" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#84cc16"/><stop offset="1" stop-color="#3f6212"/></linearGradient></defs><rect x="6" y="4" width="108" height="108" fill="url(#bharvestlane)"/><path d="M60 100 V48" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M60 62 C44 62 36 50 36 36 C52 36 60 46 60 62 Z M60 52 C60 36 70 26 86 26 C86 42 76 52 60 52 Z" fill="#fff"/><rect x="6" y="4" width="108" height="108" rx="26" fill="url(#gharvestlane)"/></g>
+<rect x="6" y="4" width="108" height="108" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2"/></svg>
