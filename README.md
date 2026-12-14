@@ -4,7 +4,7 @@
 
 <h1 align="center">Yash Dashrath</h1>
 
-<p align="center"><strong>Software developer building offline-first apps, games and open-source tools.</strong><br>TypeScript, React Native, Expo and Three.js. Based in Pune, India.</p>
+<p align="center"><strong>Software developer crafting offline-first apps, games and open-source tools.</strong><br>TypeScript, React Native, Expo and Three.js. Based in Pune, India.</p>
 
 <p align="center">[Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [@madebyyassh](https://www.instagram.com/madebyyassh/) · [X @YashDashrath](https://x.com/yashdashrath)</p>
 
@@ -62,7 +62,7 @@
 <tr><td width="50%" valign="top" align="center"><img src=".github/tech/logos/cpp-programs.svg" alt="CPP-Programs logo" width="46" align="center"> [**CPP-Programs**](https://github.com/yashdashrath18/CPP-Programs)<br>C++ practice programs and programming fundamentals.</td><td width="50%" valign="top" align="center"><img src=".github/tech/logos/student-management-system.svg" alt="Student Management System logo" width="46" align="center"> **Student Management System**<br>C++ OOP console application with STL vectors, file persistence, CRUD, and CGPA validation.</td></tr>
 </table>
 
-<p align="center">Showcase repositories contain no app source code. Open-source projects are marked MIT licensed above.</p>
+<p align="center">Showcase repositories are display cases only: no app source code inside. Open-source projects are marked MIT licensed above.</p>
 
 <p align="center"><img src=".github/tech/divider.svg" alt="" width="100%"></p>
 
@@ -82,7 +82,7 @@
 <h2 align="center"><img src=".github/tech/headers/stack.svg" alt="Stack" width="640"></h2>
 
 <p align="center">
-  <img src=".github/tech/stack-3d.svg" alt="3D stack logos: TypeScript, React Native, Expo, Three.js, Vite, JavaScript, Python, C++ and Arduino" width="100%">
+  <img src=".github/tech/stack-3d.svg" alt="Inventory hotbar stack: TypeScript, React Native, Expo, Three.js, Vite, JavaScript, Python, C++ and Arduino" width="100%">
 </p>
 
 <p align="center">TypeScript · React Native · Expo · Three.js · Vite · JavaScript · Python · C++ · Arduino</p>
