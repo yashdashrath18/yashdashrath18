@@ -1,64 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Tech stack 3D logos"><defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#ffffff" opacity=".55"/></pattern></defs><rect width="1200" height="300" rx="36" fill="#C3B2EC"/><rect width="1200" height="300" rx="36" fill="url(#dots)"/><text x="600" y="62" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#2e1a5e" text-anchor="middle">STACK</text><defs><linearGradient id="s0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3178c6"/><stop offset="1" stop-color="#1e4f82"/></linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Tech stack 3D logos"><defs><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#ffffff" opacity=".55"/></pattern></defs><rect width="1200" height="300" rx="36" fill="#C3B2EC"/><rect width="1200" height="300" rx="36" fill="url(#dots)"/><text x="600" y="62" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#2e1a5e" text-anchor="middle">STACK</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.8s" repeatCount="indefinite"/><defs><linearGradient id="s0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3178c6"/><stop offset="1" stop-color="#1e4f82"/></linearGradient>
 <linearGradient id="h0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="35.0" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="30.0" y="92" width="112" height="112" rx="28" fill="url(#s0)"/>
 <rect x="30.0" y="92" width="112" height="112" rx="28" fill="url(#h0)"/>
 <rect x="30.0" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="86.0" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">TS</text>
-<text x="86.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">TypeScript</text><defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#61dafb"/><stop offset="1" stop-color="#1b7f9e"/></linearGradient>
+<text x="86.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">TypeScript</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.6s" repeatCount="indefinite"/><defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#61dafb"/><stop offset="1" stop-color="#1b7f9e"/></linearGradient>
 <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="163.5" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="158.5" y="92" width="112" height="112" rx="28" fill="url(#s1)"/>
 <rect x="158.5" y="92" width="112" height="112" rx="28" fill="url(#h1)"/>
 <rect x="158.5" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="214.5" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">RN</text>
-<text x="214.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">React Native</text><defs><linearGradient id="s2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#4c2fb3"/></linearGradient>
+<text x="214.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">React Native</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.4s" repeatCount="indefinite"/><defs><linearGradient id="s2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#4c2fb3"/></linearGradient>
 <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="292.0" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="287.0" y="92" width="112" height="112" rx="28" fill="url(#s2)"/>
 <rect x="287.0" y="92" width="112" height="112" rx="28" fill="url(#h2)"/>
 <rect x="287.0" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="343.0" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Ex</text>
-<text x="343.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Expo</text><defs><linearGradient id="s3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3a3a3"/><stop offset="1" stop-color="#262626"/></linearGradient>
+<text x="343.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Expo</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.2s" repeatCount="indefinite"/><defs><linearGradient id="s3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3a3a3"/><stop offset="1" stop-color="#262626"/></linearGradient>
 <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="420.5" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="415.5" y="92" width="112" height="112" rx="28" fill="url(#s3)"/>
 <rect x="415.5" y="92" width="112" height="112" rx="28" fill="url(#h3)"/>
 <rect x="415.5" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="471.5" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">3D</text>
-<text x="471.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Three.js</text><defs><linearGradient id="s4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<text x="471.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Three.js</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0s" repeatCount="indefinite"/><defs><linearGradient id="s4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
 <linearGradient id="h4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="549.0" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="544.0" y="92" width="112" height="112" rx="28" fill="url(#s4)"/>
 <rect x="544.0" y="92" width="112" height="112" rx="28" fill="url(#h4)"/>
 <rect x="544.0" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="600.0" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">V</text>
-<text x="600.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Vite</text><defs><linearGradient id="s5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#facc15"/><stop offset="1" stop-color="#a16207"/></linearGradient>
+<text x="600.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Vite</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.2s" repeatCount="indefinite"/><defs><linearGradient id="s5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#facc15"/><stop offset="1" stop-color="#a16207"/></linearGradient>
 <linearGradient id="h5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="677.5" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="672.5" y="92" width="112" height="112" rx="28" fill="url(#s5)"/>
 <rect x="672.5" y="92" width="112" height="112" rx="28" fill="url(#h5)"/>
 <rect x="672.5" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="728.5" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">JS</text>
-<text x="728.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">JavaScript</text><defs><linearGradient id="s6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<text x="728.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">JavaScript</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.4s" repeatCount="indefinite"/><defs><linearGradient id="s6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
 <linearGradient id="h6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="806.0" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="801.0" y="92" width="112" height="112" rx="28" fill="url(#s6)"/>
 <rect x="801.0" y="92" width="112" height="112" rx="28" fill="url(#h6)"/>
 <rect x="801.0" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="857.0" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Py</text>
-<text x="857.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Python</text><defs><linearGradient id="s7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
+<text x="857.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Python</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.6s" repeatCount="indefinite"/><defs><linearGradient id="s7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient>
 <linearGradient id="h7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="934.5" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="929.5" y="92" width="112" height="112" rx="28" fill="url(#s7)"/>
 <rect x="929.5" y="92" width="112" height="112" rx="28" fill="url(#h7)"/>
 <rect x="929.5" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="985.5" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">C++</text>
-<text x="985.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">C++</text><defs><linearGradient id="s8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<text x="985.5" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">C++</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.8s" begin="0.8s" repeatCount="indefinite"/><defs><linearGradient id="s8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
 <linearGradient id="h8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect x="1063.0" y="101" width="112" height="112" rx="28" fill="#3b2a6b" opacity=".30"/>
 <rect x="1058.0" y="92" width="112" height="112" rx="28" fill="url(#s8)"/>
 <rect x="1058.0" y="92" width="112" height="112" rx="28" fill="url(#h8)"/>
 <rect x="1058.0" y="92" width="112" height="112" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
 <text x="1114.0" y="164" font-family="Arial,sans-serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">Ar</text>
-<text x="1114.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Arduino</text></svg>
+<text x="1114.0" y="240" font-family="Arial,sans-serif" font-size="19" font-weight="bold" fill="#2e1a5e" text-anchor="middle">Arduino</text></g><circle cx="452" cy="52" r="7" fill="#6C3CE9"><animate attributeName="r" values="7;10;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="748" cy="52" r="7" fill="#6C3CE9"><animate attributeName="r" values="7;10;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/></circle><defs><clipPath id="stackclip"><rect width="1200" height="300" rx="36"/></clipPath></defs><g clip-path="url(#stackclip)"><rect x="-260" y="-60" width="150" height="430" fill="#ffffff" opacity=".16" transform="rotate(16 600 150)"><animate attributeName="x" values="-260;1400;1400" keyTimes="0;0.5;1" dur="7s" repeatCount="indefinite"/></rect></g></svg>
