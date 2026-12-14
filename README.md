@@ -8,12 +8,19 @@
 
 [Portfolio](https://yashdashrath18.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/yash-dashrath) · [@madebyyassh](https://www.instagram.com/madebyyassh/) · [X @YashDashrath](https://x.com/yashdashrath)
 
+<p align="center">
+  <img src=".github/tech/typing.svg" alt="I build offline-first apps, native React Native, games with feel and open-source tools" width="640">
+</p>
+
 Open to **tech internships** and product collaborations.
+
+<p align="center"><img src=".github/tech/divider.svg" alt="" width="100%"></p>
 
 ## All projects
 
 ### Featured
 
+- <img src=".github/tech/logos/beatlo.svg" alt="Beatlo logo" width="30" align="center"> [**Beatlo**](https://github.com/yashdashrath18/beatlo): offline music player for files already on your phone, Apple Music inspired, with haptics and tap sounds on every tap. V1 built and locally verified; phone testing pending.
 - <img src=".github/tech/logos/thick.svg" alt="Thick logo" width="30" align="center"> [**Thick**](https://github.com/yashdashrath18/thick): satisfying ASMR calculator where every key press answers with sound and haptics.
 - <img src=".github/tech/logos/xevlo.svg" alt="Xevlo logo" width="30" align="center"> [**Xevlo**](https://github.com/yashdashrath18/xevlo): offline Pomodoro focus timer with presets, ambient sound mixing, tasks, and stats.
 - <img src=".github/tech/logos/blobbo.svg" alt="Blobbo logo" width="30" align="center"> [**Blobbo**](https://github.com/yashdashrath18/blobbo): calm notes with text, checklists, and sketch notes on dotted paper.
@@ -63,9 +70,16 @@ Showcase repositories contain no app source code. Open-source projects are marke
 
 ## Currently building
 
+<p align="center">
+  <img src=".github/tech/now-building.svg" alt="Now building Beatlo, an offline music player. Version 1 built, phone testing pending." width="100%">
+</p>
+
+- Beatlo phone testing and V2 planning: embedded artwork, tags and lyrics.
 - Native app testing and release preparation.
 - Open-source tools: Sketlo and approval-guard.
 - Private game development: Harvest Lane 3D and Bitevlo phone playtesting.
+
+<p align="center"><img src=".github/tech/divider.svg" alt="" width="100%"></p>
 
 ## Stack
 

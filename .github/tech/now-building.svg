@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Now building Beatlo, an offline music player. Version 1 built, phone testing pending.">
+<defs>
+<linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9E2FF"/><stop offset="1" stop-color="#C3B2EC"/></linearGradient>
+<linearGradient id="ndisc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9A3D"/><stop offset="0.55" stop-color="#FF5A1A"/><stop offset="1" stop-color="#E01E1E"/></linearGradient>
+<pattern id="ndots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#FFFFFF" opacity="0.45"/></pattern>
+</defs>
+<rect width="1200" height="220" rx="36" fill="url(#nbg)"/><rect width="1200" height="220" rx="36" fill="url(#ndots)"/>
+<rect x="1052" y="-34" width="120" height="120" rx="30" fill="#6C3CE9" opacity="0.85" transform="rotate(14 1112 26)"/>
+<rect x="-30" y="150" width="110" height="110" rx="28" fill="#7440E8" opacity="0.7" transform="rotate(-12 25 205)"/>
+<text x="64" y="62" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="5" fill="#6C3CE9">NOW BUILDING</text>
+<text x="60" y="132" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#1B1430">Beatlo</text>
+<text x="64" y="172" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#463A6B">Offline music player · plays files already on your phone</text>
+<rect x="470" y="44" width="392" height="48" rx="24" fill="#6C3CE9"/>
+<text x="500" y="76" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">V1 built · phone testing pending</text>
+<g><rect x="918" y="30" width="238" height="160" rx="30" fill="#0B0B0D"/>
+<circle cx="1037" cy="96" r="46" fill="url(#ndisc)"><animate attributeName="r" values="44;48;44" dur="1.8s" repeatCount="indefinite"/></circle>
+<polygon points="1024,74 1024,118 1062,96" fill="#FFFFFF"/><rect x="946" y="132" width="17" height="46" rx="8" fill="#FF7A1A"><animate attributeName="height" values="46;18;46" dur="0.7s" repeatCount="indefinite"/><animate attributeName="y" values="132;160;132" dur="0.7s" repeatCount="indefinite"/></rect><rect x="976" y="100" width="17" height="78" rx="8" fill="#FF7A1A"><animate attributeName="height" values="78;26;78" dur="0.55s" repeatCount="indefinite"/><animate attributeName="y" values="100;152;100" dur="0.55s" repeatCount="indefinite"/></rect><rect x="1006" y="120" width="17" height="58" rx="8" fill="#FF7A1A"><animate attributeName="height" values="58;19;58" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="120;159;120" dur="0.85s" repeatCount="indefinite"/></rect><rect x="1036" y="86" width="17" height="92" rx="8" fill="#FF7A1A"><animate attributeName="height" values="92;30;92" dur="0.62s" repeatCount="indefinite"/><animate attributeName="y" values="86;148;86" dur="0.62s" repeatCount="indefinite"/></rect><rect x="1066" y="112" width="17" height="66" rx="8" fill="#FF7A1A"><animate attributeName="height" values="66;22;66" dur="0.75s" repeatCount="indefinite"/><animate attributeName="y" values="112;156;112" dur="0.75s" repeatCount="indefinite"/></rect><rect x="1096" y="94" width="17" height="84" rx="8" fill="#FF7A1A"><animate attributeName="height" values="84;28;84" dur="0.5s" repeatCount="indefinite"/><animate attributeName="y" values="94;150;94" dur="0.5s" repeatCount="indefinite"/></rect><rect x="1126" y="128" width="17" height="50" rx="8" fill="#FF7A1A"><animate attributeName="height" values="50;18;50" dur="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="128;160;128" dur="0.8s" repeatCount="indefinite"/></rect></g>
+</svg>
