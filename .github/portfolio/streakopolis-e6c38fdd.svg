@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}.t{font-size:21px;font-weight:700;fill:#f0f6fc}.d{font-size:14.5px;fill:#c9d1d9}.m{font-size:13px;fill:#9da7b3}
+.run{stroke-dasharray:14 86;animation:run 6s linear infinite;animation-delay:-1s}@keyframes run{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.run{animation:none}}</style>
+<rect x="2" y="2" width="396" height="186" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<rect class="run" x="2" y="2" width="396" height="186" rx="14" pathLength="100" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<text x="24" y="44" class="t">streakopolis</text><text x="24" y="78" class="d">Your GitHub contributions as a 3D city for your</text><text x="24" y="100" class="d">profile README.</text><circle cx="30" cy="163" r="6" fill="#f1e05a"/><text x="42" y="168" class="m">JavaScript</text><path transform="translate(140,155)" d="M8 .5l2.3 4.7 5.2.8-3.8 3.6.9 5.2L8 12.4l-4.6 2.4.9-5.2L.5 6l5.2-.8z" fill="#e3b341"/><text x="162" y="168" class="m">1</text><text x="192" y="168" class="m">0 forks</text></svg>
